@@ -22,7 +22,7 @@ En el caso de uso numero 4 tenemos como precondición que el caso numero 3 haya 
 
 En el caso de uso numero 5 tenemos como precondicion que el caso de uso numero 4 se haya completado su condición final que es la de mostrar reportes mensuales, para generar como postcondición permitir la consulta por medio del servicio WEB, reportes mostrados con satisfacción. 
 
-Flujo Básico de eventos
+FLUJO BÁSICO DE EVENTOS
 
 El flujo básico de eventos es el presentado por el orden de los casos de uso y el mostrado por medio de las pre y post condiciones primero de deben aplicar los casos de uso uno y dos cuando se generen ambas postcondiciones, se permitirá la ejecución del caso de uso número 3 cuando y con su postcondicion completada, se podrán aplicar los casos de uso 4 y 5 respectivamente. 
  
