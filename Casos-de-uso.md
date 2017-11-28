@@ -26,5 +26,5 @@ FLUJO BÁSICO DE EVENTOS
 
 El flujo básico de eventos es el presentado por el orden de los casos de uso y el mostrado por medio de las pre y post condiciones primero de deben aplicar los casos de uso uno y dos cuando se generen ambas postcondiciones, se permitirá la ejecución del caso de uso número 3 cuando y con su postcondicion completada, se podrán aplicar los casos de uso 4 y 5 respectivamente. 
 
-** Diagrama de casos de uso <a href="https://ibb.co/hsUq7m"><img src="https://preview.ibb.co/bTPOSm/Use_Cases.jpg" alt="Use_Cases" border="0"></a>
+# Diagrama de casos de uso <a href="https://ibb.co/hsUq7m"><img src="https://preview.ibb.co/bTPOSm/Use_Cases.jpg" alt="Use_Cases" border="0"></a>
  
